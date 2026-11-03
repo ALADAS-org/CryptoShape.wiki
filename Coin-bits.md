@@ -1,5 +1,5 @@
 
-**From Coin Minting to Digital Fingerprints: Cryptocurrencies and the Physical Preservation of Digital Keys**
+**From Bitcoin to Coin bits : the Physical Preservation of Digital Keys**
 
 Author: Daniel Rodet
 Original publication: Bulletin de la Société française de numismatique, October 2025, pp. 325–331.
