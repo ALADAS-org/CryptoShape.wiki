@@ -1,10 +1,10 @@
-<img width="1321" height="1191" alt="hexagone aladas" src="https://github.com/user-attachments/assets/0e1c09fa-44e5-4e0f-852e-4a3923a2b44d" />
-From Coin Minting to Digital Fingerprints: Cryptocurrencies and the Physical Preservation of Digital Keys
+
+**From Coin Minting to Digital Fingerprints: Cryptocurrencies and the Physical Preservation of Digital Keys**
 
 Author: Daniel Rodet
 Original publication: Bulletin de la Société française de numismatique, October 2025, pp. 325–331.
 
-Abstract
+**Abstract**
 
 The development of cryptocurrencies and blockchain technology raises new questions about the relationship between digital money, physical objects and monetary history.
 
@@ -16,17 +16,17 @@ Beyond their technical function, these tokens raise broader questions about the 
 
 By revisiting the historical role of coins as tangible stores of value, this contribution proposes a dialogue between numismatics and the emerging field of crypto-assets. It suggests that the reuse of historical or newly minted metal tokens could contribute to new forms of private numismatic money and physical digital-asset custody.
 
-Keywords
+**Keywords**
 
 Numismatics; Bitcoin; Cryptocurrencies; Blockchain; Physical Bitcoins; Cold Storage; Private Keys; Seed Phrase; BIP39; Casascius Coins; LBCoin; Metal Tokens; Monetary History; Digital Assets; Hybrid Money.
 
-Original publication
+**Original publication**
 
 Rodet, Daniel (2025). "Cryptomonnaies : de la frappe des pièces à l'empreinte numérique." Bulletin de la Société française de numismatique, October 2025, pp. 325–331.
 
 Original article published in French.
 
-Subject areas
+**Subject areas**
 
 Numismatics and monetary history
 
@@ -38,5 +38,5 @@ Metal tokens and alternative monetary systems
 
 Digital and physical forms of ownership
 
-
+Original open source article :
 https://zenodo.org/uploads/23928368
