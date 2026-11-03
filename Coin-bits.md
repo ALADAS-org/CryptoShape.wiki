@@ -39,4 +39,5 @@ Metal tokens and alternative monetary systems
 Digital and physical forms of ownership
 
 **Original open source article :**
+[text](https://zenodo.org/records/23928368?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6IjM0ZWI2MmRlLTQ2N2ItNDBjNC04Mzg5LWQzOGZlMTdiMmZkOCIsImRhdGEiOnt9LCJyYW5kb20iOiIwNDg1ODQwODNlNWZkYzJmZDgxNTVjYzQzMzI4M2E0ZCJ9.d2Z5c0j6kjDdyP8-Vap9j9EnRFUyRhLALxSdjwHRGr6ZCNLkgMbBhmHmfK2z4DCcTkJ7ahT38VwJjOkZ-lyYfQ)
 https://zenodo.org/uploads/23928368
