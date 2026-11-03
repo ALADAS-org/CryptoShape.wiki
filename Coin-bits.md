@@ -38,5 +38,5 @@ Metal tokens and alternative monetary systems
 
 Digital and physical forms of ownership
 
-Original open source article :
+**Original open source article :**
 https://zenodo.org/uploads/23928368
