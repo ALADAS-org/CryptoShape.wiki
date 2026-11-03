@@ -2,7 +2,7 @@
 **From Bitcoin to Coin bits : the Physical Preservation of Digital Keys**
 
 Author: Daniel Rodet
-Original publication: Bulletin de la Société française de numismatique, October 2025, pp. 325–331.
+_Original publication: Bulletin de la Société française de numismatique, October 2025, pp. 325–331._
 
 **Abstract**
 
@@ -24,7 +24,7 @@ Numismatics; Bitcoin; Cryptocurrencies; Blockchain; Physical Bitcoins; Cold Stor
 
 Rodet, Daniel (2025). "Cryptomonnaies : de la frappe des pièces à l'empreinte numérique." Bulletin de la Société française de numismatique, October 2025, pp. 325–331.
 
-Original article published in French.
+_Original article published in French._
 
 **Subject areas**
 
